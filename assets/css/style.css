@@ -1,0 +1,9 @@
+body {
+	margin: 0;
+	width: 100vw;
+	height: 100vh;
+	background-size: 100vw 100vh;
+	display: grid;
+	grid-template-columns: repeat(85, 1fr);
+	grid-template-rows: repeat(48, 1fr);
+}
